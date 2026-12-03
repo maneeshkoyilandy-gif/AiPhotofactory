@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AiPhotofactory by Manu — graphic design, video editing, AI creations and digital marketing.">
+<title>AiPhotofactory | Manu — Creative Freelancer</title>
+<style>
+:root{--teal:#0F536B;--turq:#0DAC9A;--ink:#18242A;--muted:#65757A;--paper:#F7FAF9;--line:#DCE8E6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--teal)}.brand img{width:48px;height:48px;object-fit:contain}nav{display:flex;gap:20px;font-size:13px;color:var(--muted)}nav a:hover{color:var(--turq)}
+.hero{background:linear-gradient(135deg,#F3FAF8,#fff 58%,#EAF7F5);padding:74px 0 68px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.eyebrow,.section-kicker{color:var(--turq);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.055em;color:var(--teal);margin:16px 0}.hero p{max-width:600px;color:var(--muted);font-size:17px}.tagline{font-size:19px;font-weight:650}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 19px;border-radius:8px;background:var(--teal);color:white;font-weight:700;font-size:14px}.btn.alt{background:white;color:var(--teal);border:1px solid var(--line)}.hero-logo{background:white;border:1px solid var(--line);border-radius:24px;padding:25px;box-shadow:0 18px 50px rgba(15,83,107,.08);display:flex;align-items:center;justify-content:center;min-height:300px}.hero-logo img{max-width:100%;max-height:300px;object-fit:contain}
+section{padding:76px 0}.soft{background:var(--paper)}h2{font-size:clamp(29px,4vw,42px);line-height:1.15;color:var(--teal);margin:8px 0 12px;letter-spacing:-.03em}.intro{max-width:720px;color:var(--muted)}.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}.service{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff}.num{color:var(--turq);font-size:12px;font-weight:800}.service h3{color:var(--teal);margin:10px 0 7px}.service p{font-size:13px;color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.work-card,.video-card{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff;box-shadow:0 5px 18px rgba(15,83,107,.045)}.work-card img{width:100%;height:320px;object-fit:cover;display:block}.work-meta{padding:13px 15px}.work-meta h3{font-size:14px;margin:0 0 4px;color:var(--teal)}.work-meta span{font-size:12px;color:var(--muted)}.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}.video-card video{width:100%;height:320px;object-fit:cover;display:block;background:#e9efed}
+.case{background:var(--teal);color:#fff;border-radius:20px;padding:30px;margin-top:28px}.case h3{font-size:23px;margin:0 0 5px}.case p{color:#dcebed}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}.metric{background:rgba(255,255,255,.1);padding:17px;border:1px solid rgba(255,255,255,.16);border-radius:10px}.metric strong{display:block;font-size:clamp(19px,3vw,28px)}.metric span{font-size:11px;color:#d5e7e8}.evidence-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.evidence{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}.evidence img{width:100%;height:230px;object-fit:cover;display:block}.evidence figcaption{padding:8px;font-size:11px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.about-panel{border-left:3px solid var(--turq);padding:8px 0 8px 22px;color:var(--muted)}.contact{background:linear-gradient(135deg,#F0F8F6,#fff)}.contact-card{background:white;border:1px solid var(--line);border-radius:18px;padding:28px;max-width:720px;margin-top:25px}.contact-list{display:grid;gap:10px;color:var(--muted);font-size:15px}.contact-list strong{color:var(--teal)}footer{background:#092F3C;color:#dcebed;padding:26px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-logo{min-height:210px}.services{grid-template-columns:repeat(2,1fr)}.gallery,.video-grid{grid-template-columns:repeat(2,1fr)}.evidence-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.wrap{padding:0 17px}.hero{padding:54px 0}section{padding:55px 0}.services,.gallery,.video-grid{grid-template-columns:1fr}.work-card img,.video-card video{height:auto;max-height:500px}.metrics{grid-template-columns:repeat(2,1fr)}.evidence img{height:180px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#home"><img src="assets/aiphotofactory-logo.png" alt="AiPhotofactory logo">AiPhotofactory</a><nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Design</a><a href="#video">Video</a><a href="#ai">AI Creations</a><a href="#marketing">Marketing</a><a href="#contact">Contact</a></nav></div></header>
+<main id="home"><div class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Personal Creative Brand · Kerala, India</div><h1>Ideas into<br><span style="color:var(--turq)">visual impact.</span></h1><div class="tagline">We Create. You Grow.</div><p>I'm Manu, Founder &amp; Creative Freelancer at AiPhotofactory. I create thoughtful visuals, engaging videos, AI-powered content and digital campaigns for brands and businesses.</p><div class="actions"><a class="btn" href="#contact">Let's work together</a><a class="btn alt" href="AiPhotofactory_Portfolio.pdf" download>Download PDF portfolio</a></div></div><div class="hero-logo"><img src="assets/aiphotofactory-logo.png" alt="Original AiPhotofactory logo"></div></div></div>
+<section id="about"><div class="wrap about-grid"><div><div class="section-kicker">01 / About</div><h2>Creative thinking.<br>Practical execution.</h2><p class="intro">I'm Manu, the founder of AiPhotofactory. With 2–3 years of creative experience, I combine design, editing and AI tools to help businesses communicate clearly and creatively.</p></div><div class="about-panel"><b>Founder &amp; Creative Freelancer</b><p>My work spans graphic design, video editing, AI image and video creation, and Meta advertising. I value clear communication, purposeful visuals and work that fits each client's goals.</p><b>Based in Kerala, India</b><p>Available for creative collaborations and digital projects.</p></div></div></section>
+<section class="soft" id="services"><div class="wrap"><div class="section-kicker">02 / What I do</div><h2>Creative services</h2><p class="intro">A connected set of creative and digital services for brands, businesses and individuals.</p><div class="services">
+<div class="service"><div class="num">01</div><h3>Graphic Design</h3><p>Social media creatives, posters, promotional artwork, personalized designs and visual communication.</p></div><div class="service"><div class="num">02</div><h3>Video Editing</h3><p>Short-form videos, promotional edits, real-footage post-production and story-led video content.</p></div><div class="service"><div class="num">03</div><h3>AI Creations</h3><p>AI-generated visuals, cinematic scenes, AI-assisted animation, photo concepts and creative advertising.</p></div><div class="service"><div class="num">04</div><h3>Digital Marketing</h3><p>Meta campaign planning and management, ad creative, audience targeting, monitoring and reporting.</p></div></div></div></section>
+<section id="work"><div class="wrap"><div class="section-kicker">03 / Selected work</div><h2>Graphic design</h2><p class="intro">A selection of campaign, healthcare, personalized and social creative projects.</p><div class="gallery"><article class="work-card"><img src="assets/graphic_1.jpg" alt="UDF Campaign Creative"><div class="work-meta"><h3>UDF Campaign Creative</h3><span>Graphic Design</span></div></article>
+<article class="work-card"><img src="assets/graphic_2.jpg" alt="Aster MIMS Appreciation Design"><div class="work-meta"><h3>Aster MIMS Appreciation Design</h3><span>Graphic Design</span></div></article>
+<article class="work-card"><img src="assets/graphic_3.jpg" alt="Personalized Birthday Creative"><div class="work-meta"><h3>Personalized Birthday Creative</h3><span>Graphic Design</span></div></article>
+<article class="work-card"><img src="assets/graphic_4.jpg" alt="Couple Photo Music Creative"><div class="work-meta"><h3>Couple Photo Music Creative</h3><span>Graphic Design</span></div></article>
+<article class="work-card"><img src="assets/graphic_5.jpg" alt="Medora Healthcare Promotion"><div class="work-meta"><h3>Medora Healthcare Promotion</h3><span>Graphic Design</span></div></article></div></div></section>
+<section class="soft" id="video"><div class="wrap"><div class="section-kicker">04 / Motion &amp; storytelling</div><h2>Video editing &amp; creation</h2><p class="intro">AI-generated video projects and real-footage shoots are presented separately. Short previews are included; original full-length videos remain with the creator.</p><h3 style="color:var(--teal);margin-top:28px">AI video creation &amp; editing</h3><div class="video-grid"><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_01.jpg">
+        <source src="assets/videos/preview_01.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>AI insect adventure</h3><span>AI-generated cinematic storytelling</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_02.jpg">
+        <source src="assets/videos/preview_02.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>AI insect adventure — alternate scene</h3><span>AI-generated cinematic storytelling</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_03.jpg">
+        <source src="assets/videos/preview_03.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Medical 3D explainer</h3><span>AI-assisted healthcare animation and editing</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_04.jpg">
+        <source src="assets/videos/preview_04.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Cinematic Kerala visual</h3><span>AI-generated cinematic visual</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_05.jpg">
+        <source src="assets/videos/preview_05.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Family storytelling scene</h3><span>AI-generated character storytelling</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_06.jpg">
+        <source src="assets/videos/preview_06.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Mythological cinematic scene</h3><span>AI-generated mythological visual</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_07.jpg">
+        <source src="assets/videos/preview_07.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Mythological character sequence</h3><span>AI-generated cinematic character video</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_10.jpg">
+        <source src="assets/videos/preview_10.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Cinematic AI character video</h3><span>AI-generated live-action-style visual</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_11.jpg">
+        <source src="assets/videos/preview_11.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>2D cartoon explainer</h3><span>AI-assisted 2D animation and editing</span></div>
+    </article></div><h3 style="color:var(--teal);margin-top:38px">Real shoot &amp; video editing</h3><div class="video-grid"><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_08.jpg">
+        <source src="assets/videos/preview_08.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Medora pharmacy real shoot</h3><span>Real-footage shoot and editing</span></div>
+    </article><article class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video_09.jpg">
+        <source src="assets/videos/preview_09.mp4" type="video/mp4">
+      </video>
+      <div class="work-meta"><h3>Child-focused real shoot</h3><span>Real-footage shoot and editing</span></div>
+    </article></div></div></section>
+<section id="ai"><div class="wrap"><div class="section-kicker">05 / AI-powered visuals</div><h2>AI creations</h2><p class="intro">Creative AI image concepts, cinematic visual direction, photo transformation and advertising artwork.</p><div class="gallery"><article class="work-card"><img src="assets/ai_image_1.jpg" alt="Cinematic Vehicle Visual"><div class="work-meta"><h3>Cinematic Vehicle Visual</h3><span>AI Creation</span></div></article>
+<article class="work-card"><img src="assets/ai_image_2.jpg" alt="Couple Photo Transformation"><div class="work-meta"><h3>Couple Photo Transformation</h3><span>AI Creation</span></div></article>
+<article class="work-card"><img src="assets/ai_image_3.jpg" alt="Nikah Invitation Artwork"><div class="work-meta"><h3>Nikah Invitation Artwork</h3><span>AI Creation</span></div></article>
+<article class="work-card"><img src="assets/ai_image_4.jpg" alt="Surreal Advertising Concept"><div class="work-meta"><h3>Surreal Advertising Concept</h3><span>AI Creation</span></div></article></div></div></section>
+<section class="soft" id="marketing"><div class="wrap"><div class="section-kicker">06 / Campaign experience</div><h2>Digital marketing</h2><p class="intro">A documented Meta Ads awareness campaign managed for Dr. Reshad’s MEDORA Pediatric &amp; Family Centre.</p><div class="case"><div class="eyebrow" style="color:#7DE0D3">Case study · September 2026</div><h3>MEDORA — Meta Ads Awareness Campaign</h3><p>Complete campaign management: ad creative, audience targeting, campaign execution, performance monitoring and reporting.</p><div class="metrics"><div class="metric"><strong>306,978</strong><span>People reached</span></div><div class="metric"><strong>397,498</strong><span>Impressions</span></div><div class="metric"><strong>₹1,186.44</strong><span>Amount spent</span></div><div class="metric"><strong>₹3.86</strong><span>Cost per 1,000 reached</span></div></div><p style="font-size:13px">Awareness objective · ₹200 daily budget · 18–25 September 2026 · Instagram and Facebook. Age breakdown shows 18–24 as the largest segment. Instagram was the larger placement in the supplied chart.</p><p style="font-size:11px;color:#c6dadd">Results transcribed from supplied Meta Ads screenshots. Leads, conversions and bookings are not claimed because they were not shown in the evidence.</p></div><div class="evidence-grid"><figure class="evidence"><img src="assets/campaign_1.jpg" alt="Campaign Overview"><figcaption>Campaign Overview</figcaption></figure>
+<figure class="evidence"><img src="assets/campaign_2.jpg" alt="Performance Summary"><figcaption>Performance Summary</figcaption></figure>
+<figure class="evidence"><img src="assets/campaign_3.jpg" alt="Audience Breakdown"><figcaption>Audience Breakdown</figcaption></figure>
+<figure class="evidence"><img src="assets/campaign_4.jpg" alt="Placement Breakdown"><figcaption>Placement Breakdown</figcaption></figure></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-kicker">07 / Contact</div><h2>Let's create something meaningful.</h2><p class="intro">Have a project in mind? Get in touch and let's discuss how creative design, video and digital marketing can support your goals.</p><div class="contact-card"><div class="eyebrow">Manu · Founder &amp; Creative Freelancer</div><div class="contact-list"><div><strong>WhatsApp:</strong> <a href="https://wa.me/919656818327">+91 9656818327</a></div><div><strong>Email:</strong> <a href="mailto:maneeshkoyilandy@gmail.com">maneeshkoyilandy@gmail.com</a></div><div><strong>Instagram:</strong> <a href="https://instagram.com/ai_photofactory">@ai_photofactory</a></div></div><div class="actions"><a class="btn" href="https://wa.me/919656818327">Message on WhatsApp</a><a class="btn alt" href="AiPhotofactory_Portfolio.pdf" download>Get PDF portfolio</a></div></div></div></section>
+</main><footer><div class="wrap footer-inner"><span>© AiPhotofactory · Manu</span><span>We Create. You Grow.</span></div></footer></body></html>
